@@ -55,31 +55,25 @@
       "slug": "sh2025-118-heavenly-meeting",
       "songId": "sh 118 (sh2025) — Heavenly Meeting",
       "bookId": "sh2025",
-      "version": "v2",
+      "version": "v3",
+      "defaultPlayback": true,
       "completeness": "complete",
       "transcriptionMethod": "source-derived-correction",
       "limitations": [
-        "Full retained notation stream, not a certified edition transcription; printed lyric underlay remains incomplete.",
-        "The remaining printed lyrics are unavailable because direct note-to-syllable alignment was not established without guessing.",
-        "Shape tags are derived review evidence and are not direct per-note engraving proof.",
-        "The scan visibly has numbered 1/2 endings, while the retained MXL has only a backward repeat at measure 19 and no numbered ending elements; the derivative preserves that boundary and does not invent ending branches.",
-        "Playback follows the retained encoded navigation; repeat and numbered-ending fidelity still require human review. Source key is not certified for this publication; enter a source key to transpose."
+        "Owner-approved playback transcription; not certified against the printed edition. Printed lyric underlay and engraving details are not guaranteed."
       ],
       "musicXml": {
-        "path": "work/luna-program-20260904/sh2025/118-heavenly-meeting-correction-v2.mxl",
-        "sha256": "c10e7b3361de633e88a447d661c482aac8eac8bf5a872a545ff91bbb008fc127"
+        "path": "public/review-drafts/2025/playback-review-v1/118-heavenly-meeting/Heavenly-Meeting-118.musicxml",
+        "sha256": "8c4eeb73c8b8e4ce71e71420907bfcdcdf0a6be3888b4a37ab0f4fbf369911d6"
       },
       "source": {
-        "path": "work/source-pdfs/official-sh25-scans/SH25-HEAVENLY-MEETING.jpg",
+        "path": "public/review-publications/sh2025-118-heavenly-meeting-v2-source.jpg",
+        "reusePublishedAsset": true,
         "sha256": "bcfba8f372ba4116458bb5972a51410ca3874a0b8cc5f8079178f496222c6e47"
       },
       "evidence": {
-        "path": "work/luna-program-20260904/sh2025/118-heavenly-meeting-evidence-v2.json",
-        "sha256": "c73b8e5c19f3df9ec561583181916e37833574de7d3cdd951f254e144a878cf6"
-      },
-      "originalMusicXml": {
-        "path": "work/shapenote-musicxml/03a339caa2415ca69c6f48eb.mxl",
-        "sha256": "3f2346a8142331026011b89db6599d71320e34c4ab61cca632cb71d2afe12cd6"
+        "path": "public/review-publications/sh2025-118-heavenly-meeting-v3-evidence.json",
+        "sha256": "e68f7467a69d7fc1f8d84abeab9a0f1066e8c36c0fd20b40740f5ef1ee4f0f17"
       }
     },
     {
@@ -242,31 +236,25 @@
       "slug": "sh2025-41-evening-hymn",
       "songId": "sh 41 (sh2025) — Evening Hymn",
       "bookId": "sh2025",
-      "version": "v2",
+      "version": "v3",
+      "defaultPlayback": true,
       "completeness": "complete",
       "transcriptionMethod": "source-derived-correction",
       "limitations": [
-        "Full retained notation stream, not a certified edition transcription; printed lyric underlay remains incomplete.",
-        "Remaining printed lyric alignment is unavailable without inference.",
-        "Shape tags are derived review evidence, not direct per-note engraving proof.",
-        "Only the directly visible terminal verse lines were encoded; no new repeat or ending topology was inferred.",
-        "Playback follows the retained encoded navigation; repeat and numbered-ending fidelity still require human review. Source key is not certified for this publication; enter a source key to transpose."
+        "Owner-approved playback transcription; not certified against the printed edition. Printed lyric underlay and engraving details are not guaranteed."
       ],
       "musicXml": {
-        "path": "work/luna-program-20260904/sh2025/41-evening-hymn-correction-v2.mxl",
-        "sha256": "3c659c254e54dbbee7fe1e713c508eae6555332db3ec32bc37b7a3e6b0e60b8b"
+        "path": "public/review-drafts/2025/playback-review-v1/41-evening-hymn/Evening-Hymn-41.musicxml",
+        "sha256": "034d58fb1b879018902fa8bbff45fe4e88f02f42b49d6ce455d506001191d109"
       },
       "source": {
-        "path": "work/source-pdfs/official-sh25-scans/SH25-EVENING-HYMN.jpg",
+        "path": "public/review-publications/sh2025-41-evening-hymn-v2-source.jpg",
+        "reusePublishedAsset": true,
         "sha256": "65af3c268bcf08b2de84e55944090e1bf2905817e953964d635a2d1bd266f99b"
       },
       "evidence": {
-        "path": "work/luna-program-20260904/sh2025/41-evening-hymn-evidence-v2.json",
-        "sha256": "495d5827ab5af3c67e445196ac565a00dcfbeb1201fdc8cfd159ea06be98729d"
-      },
-      "originalMusicXml": {
-        "path": "work/shapenote-musicxml/19a80c54621e6b851dedf1d0.mxl",
-        "sha256": "0c55ec9bb3bc635a89c1ef9f4dedd7635e8675b59119b43e71e688252fa7b9e4"
+        "path": "public/review-publications/sh2025-41-evening-hymn-v3-evidence.json",
+        "sha256": "a2dbdecae564dae1d909b7159e3767292044e0f57771c84170b05ec25cd2d552"
       }
     },
     {

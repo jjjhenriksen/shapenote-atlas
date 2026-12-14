@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "queueId": "sh2025/41",
+  "listeningApproved": true,
+  "sourceCertified": false,
+  "safeToPromote": false,
+  "playbackReviewPR": "https://github.com/jjjhenriksen/shapenote-atlas/pull/554",
+  "musicXmlSha256": "034d58fb1b879018902fa8bbff45fe4e88f02f42b49d6ce455d506001191d109",
+  "supersedes": "v2"
+}

@@ -4,8 +4,10 @@ import { join } from 'node:path';
 
 const corpus = JSON.parse(readFileSync(new URL('../../public/corpus.json', import.meta.url)));
 const cases = [
+  { name: 'Evening Hymn default', ref: '/draft-scores/sh2025-41-evening-hymn-v3.json', field: 'draftScoreByBook', source: 'B:minor', target: 'C', delta: 1, defaultPlayback: true },
+  { name: 'Heavenly Meeting default', ref: '/draft-scores/sh2025-118-heavenly-meeting-v3.json', field: 'draftScoreByBook', source: 'A:minor', target: 'C', delta: 3, defaultPlayback: true },
   { name: 'major', ref: '/scores/e1f782a69c5812f4bcd5418a.json', field: 'scoreByBook', target: 'G', delta: -1 },
-  { name: 'minor', ref: '/scores/e8a639af812f0ca7c5298b2b.json', field: 'scoreByBook', target: 'C', delta: 1 },
+  { name: 'minor', ref: '/scores/4bf35f8519a5312e64dbe7bb.json', field: 'scoreByBook', target: 'C', delta: 3 },
   { name: 'unknown key', ref: '/scores/3509deecb75016f0d85fe47d.json', field: 'scoreByBook', source: 'C:minor', target: 'D', delta: 2 },
   { name: 'reference', ref: '/scores/e1f782a69c5812f4bcd5418a.json', field: 'referenceScoreByBook', target: 'G', delta: -1 },
   { name: 'draft', ref: '/draft-scores/d70b33f990339c1c2aab49d0.json', field: 'draftScoreByBook', target: 'C', delta: 5 },
@@ -30,6 +32,11 @@ for (const item of cases) {
     await page.goto(`/?book=${book}&tune=${encodeURIComponent(song.id)}`);
     await expect(page.getByRole('heading', { name: `${song.songNo} — ${song.title}`, exact: true })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Play song', exact: true })).toBeEnabled();
+    if (item.defaultPlayback) {
+      await expect(page.locator('.draft-score-note')).toBeVisible();
+      await expect(page.locator('a[href$="-v3-musicXml.musicxml"]')).toHaveAttribute('href', /-v3-musicXml\.musicxml$/);
+      await expect(page.getByLabel('Target key', { exact: true })).toBeDisabled();
+    }
     if (item.source) await page.getByLabel('Source key', { exact: true }).selectOption(item.source);
     if (item.name === 'reference') await expect(page.locator('.reference-score-note')).toBeVisible();
     if (item.name === 'draft') await expect(page.locator('.draft-score-note')).toBeVisible();
