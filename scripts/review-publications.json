@@ -68,6 +68,7 @@
       },
       "source": {
         "path": "public/review-publications/sh2025-118-heavenly-meeting-v2-source.jpg",
+        "reusePublishedAsset": true,
         "sha256": "bcfba8f372ba4116458bb5972a51410ca3874a0b8cc5f8079178f496222c6e47"
       },
       "evidence": {
@@ -248,6 +249,7 @@
       },
       "source": {
         "path": "public/review-publications/sh2025-41-evening-hymn-v2-source.jpg",
+        "reusePublishedAsset": true,
         "sha256": "65af3c268bcf08b2de84e55944090e1bf2905817e953964d635a2d1bd266f99b"
       },
       "evidence": {

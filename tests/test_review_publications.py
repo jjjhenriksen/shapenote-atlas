@@ -64,6 +64,10 @@ class ReviewPublicationsTest(unittest.TestCase):
                         entry['songId'], entry['bookId'], entry['version'], entry[field]['url'],
                         entry[field]['sha256'], entry['musicXml']['sha256'], entry['evidence']['sha256']))
                     continue
+                if field == 'source' and entry[field].get('reusePublishedAsset'):
+                    self.assertEqual(metadata[key], '/review-publications/' + Path(entry[field]['path']).name)
+                    duplicate = entry['slug'] + '-' + entry['version'] + '-source' + Path(entry[field]['path']).suffix
+                    self.assertFalse((self.public / 'review-publications' / duplicate).exists())
                 payload = (self.public / metadata[key].lstrip('/')).read_bytes()
                 self.assertEqual(hashlib.sha256(payload).hexdigest(), entry[field]['sha256'])
             if 'originalMusicXml' in entry:
@@ -103,7 +107,7 @@ class ReviewPublicationsTest(unittest.TestCase):
 
     def test_rehashed_pitch_change_rejected_before_writes(self):
         data = json.loads((ROOT / 'scripts/review-publications.json').read_text())
-        entry = next(e for e in data['publications'] if e['bookId'] == 'sh2025')
+        entry = next(e for e in data['publications'] if e['bookId'] == 'sh2025' and 'originalMusicXml' in e)
         packaged = ROOT / 'public/review-publications' / (entry['slug'] + '-' + entry['version'] + '-musicXml' + Path(entry['musicXml']['path']).suffix)
         xml = score_xml(packaged.read_bytes())
         xml.find('.//pitch/octave').text = '9'

@@ -162,13 +162,16 @@ def publish(root: Path = ROOT, public: Path | None = None, manifest: Path | None
                 pending_assets[public / "review-publications" / receipt_name] = receipt_payload
                 continue
             name = stem + "-" + field + path.suffix
+            if field == "source" and spec.get("reusePublishedAsset") is True:
+                if not re.fullmatch(r"public/review-publications/[\w.-]+-source\.(?:jpg|jpeg|png|pdf)", spec["path"]):
+                    raise ValueError("Source reuse requires an existing packaged scan path")
+                name = path.name
             packaged = root / "public" / "review-publications" / name
             retained = path if path.exists() else packaged if packaged.exists() else public / "review-publications" / name
             payload = retained.read_bytes()
             inputs[field] = payload
             if hashlib.sha256(payload).hexdigest() != spec["sha256"]:
                 raise ValueError(f"Pinned publication input changed: {path}")
-            name = stem + "-" + field + path.suffix
             urls[url_field] = "/review-publications/" + name
             pending_assets[public / "review-publications" / name] = payload
         metadata = {**urls, **external_metadata, "version": entry["version"], "completeness": entry["completeness"],

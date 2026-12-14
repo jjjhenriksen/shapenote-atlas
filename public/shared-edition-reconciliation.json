@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-10-15T21:41:17.208750+00:00",
+  "generatedAt": "2026-12-14T02:45:24.205395+00:00",
   "kind": "sacred-harp-shared-edition-reconciliation",
   "policy": "1991 and 2025 records remain edition-separated. Structured witnesses are evidence with explicit roles; an alternate witness never authorizes selected-edition promotion.",
   "source": {
     "corpus": "public/corpus.json",
-    "corpusSha256": "0cb8ea7527213774e366c842e2f48a6c0b6626b78e8c706df37b86b09511ddc6",
+    "corpusSha256": "38ed9a0003090be1126ce18bb5ad2a172146fba293dd3fa26f841690008c51fd",
     "corpusGeneratedAt": "2026-08-29T00:48:27.754448+00:00",
     "editions": [
       "sh1991",
