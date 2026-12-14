@@ -745,7 +745,7 @@ export function App() {
   const publishedDraft = availableDraft?.reviewPublication ? availableDraft : null;
   const selectedDraftScore = publishedDraft || (!reviewQueueReady || rejectedDraft ? null : availableDraft);
   const draftSelectionKey = `${bookId}/${selectedSong?.id || ""}`;
-  const preferPublishedDraft = Boolean(publishedDraft && draftSelection === draftSelectionKey);
+  const preferPublishedDraft = Boolean(publishedDraft && (publishedDraft.reviewPublication.defaultPlayback === true || draftSelection === draftSelectionKey));
   const activeScorePreview = preferPublishedDraft ? publishedDraft : selectedScorePreview || selectedReferenceScore || selectedDraftScore;
   const referenceScoreActive = !preferPublishedDraft && !selectedScorePreview && Boolean(selectedReferenceScore);
   const draftScoreActive = preferPublishedDraft || !selectedScorePreview && !selectedReferenceScore && Boolean(selectedDraftScore);

@@ -173,6 +173,8 @@ def publish(root: Path = ROOT, public: Path | None = None, manifest: Path | None
             pending_assets[public / "review-publications" / name] = payload
         metadata = {**urls, **external_metadata, "version": entry["version"], "completeness": entry["completeness"],
                     "limitations": entry["limitations"]}
+        if entry.get("defaultPlayback") is True:
+            metadata["defaultPlayback"] = True
         xml = inputs["musicXml"]
         if "originalMusicXml" in inputs:
             original = score_xml(inputs["originalMusicXml"])
