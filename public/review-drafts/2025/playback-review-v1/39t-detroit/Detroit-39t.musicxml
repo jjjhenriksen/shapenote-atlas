@@ -459,7 +459,7 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <barline location="left">
         <ending number="2" type="start" />
       </barline>
@@ -468,10 +468,9 @@
           <step>B</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>half</type>
-        <stem>down</stem>
+        <type>whole</type>
         <notehead>la</notehead>
       </note>
       <barline location="right">
@@ -883,7 +882,7 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <barline location="left">
         <ending number="2" type="start" />
       </barline>
@@ -892,10 +891,9 @@
           <step>E</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>la</notehead>
       </note>
       <barline location="right">
@@ -1338,7 +1336,7 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <barline location="left">
         <ending number="2" type="start" />
       </barline>
@@ -1347,10 +1345,9 @@
           <step>E</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>la</notehead>
       </note>
       <barline location="right">
@@ -1769,7 +1766,7 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <barline location="left">
         <ending number="2" type="start" />
       </barline>
@@ -1778,10 +1775,9 @@
           <step>E</step>
           <octave>3</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>half</type>
-        <stem>down</stem>
+        <type>whole</type>
         <notehead>la</notehead>
       </note>
       <barline location="right">
