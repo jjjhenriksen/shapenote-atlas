@@ -578,18 +578,17 @@
         </notations>
       </note>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>24</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>whole</type>
         <dot />
-        <stem>down</stem>
         <notehead>la</notehead>
         <notations>
           <tied type="stop" />
@@ -601,12 +600,11 @@
           <step>D</step>
           <octave>5</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>24</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>whole</type>
         <dot />
-        <stem>down</stem>
         <notehead>so</notehead>
         <notations>
           <tied type="stop" />
@@ -1130,18 +1128,17 @@
         </notations>
       </note>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>24</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>whole</type>
         <dot />
-        <stem>down</stem>
         <notehead>la</notehead>
         <notations>
           <tied type="stop" />
@@ -1664,18 +1661,17 @@
         </notations>
       </note>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>24</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>whole</type>
         <dot />
-        <stem>up</stem>
         <notehead>fa</notehead>
         <notations>
           <tied type="stop" />
@@ -2198,18 +2194,17 @@
         </notations>
       </note>
     </measure>
-    <measure number="13" implicit="yes">
+    <measure number="13">
       <note>
         <pitch>
           <step>G</step>
           <octave>3</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>24</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>whole</type>
         <dot />
-        <stem>down</stem>
         <notehead>fa</notehead>
         <notations>
           <tied type="stop" />
