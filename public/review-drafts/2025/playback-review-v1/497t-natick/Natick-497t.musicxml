@@ -602,17 +602,16 @@
         </notations>
       </note>
     </measure>
-    <measure number="14" implicit="yes">
+    <measure number="14">
       <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>fa</notehead>
         <notations>
           <tied type="stop" />
@@ -1120,17 +1119,16 @@
         </notations>
       </note>
     </measure>
-    <measure number="14" implicit="yes">
+    <measure number="14">
       <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>so</notehead>
         <notations>
           <tied type="stop" />
@@ -1698,17 +1696,16 @@
         </notations>
       </note>
     </measure>
-    <measure number="14" implicit="yes">
+    <measure number="14">
       <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>fa</notehead>
         <notations>
           <tied type="stop" />
@@ -2268,17 +2265,16 @@
         </notations>
       </note>
     </measure>
-    <measure number="14" implicit="yes">
+    <measure number="14">
       <note>
         <pitch>
           <step>A</step>
           <octave>2</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
-        <stem>up</stem>
+        <type>whole</type>
         <notehead>fa</notehead>
         <notations>
           <tied type="stop" />
