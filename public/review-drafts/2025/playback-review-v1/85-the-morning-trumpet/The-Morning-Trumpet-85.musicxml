@@ -1652,7 +1652,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>so</notehead>
         <beam number="1">begin</beam>
       </note>
@@ -2008,7 +2008,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>so</notehead>
         <beam number="1">begin</beam>
       </note>
@@ -2471,7 +2471,7 @@
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>up</stem>
+        <stem>down</stem>
         <notehead>la</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>

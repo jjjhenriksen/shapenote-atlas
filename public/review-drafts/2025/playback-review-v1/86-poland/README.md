@@ -4,4 +4,4 @@ Provisional four-part playback review, v1. Transcribed from the 2025 Bremen witn
 
 Playback check: 15 measures in performance order, 45 seconds at 120 quarter notes per minute. This test tempo is not encoded in the MusicXML.
 
-MusicXML SHA-256: `c403d2a1554ed86472bcdd52427cdbdc3ee6b05082413563f5f8b9d1b4885bae`
+MusicXML SHA-256: `692a632e6b7a1be5a08f29b441eec201de04434898c94e5dd64189fe5454cc6c`
