@@ -631,7 +631,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>up</stem>
+        <stem>down</stem>
         <notehead>la</notehead>
         <beam number="1">end</beam>
       </note>
