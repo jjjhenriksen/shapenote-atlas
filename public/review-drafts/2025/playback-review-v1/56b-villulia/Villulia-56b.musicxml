@@ -1713,7 +1713,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>fa</notehead>
         <beam number="1">end</beam>
       </note>
@@ -1951,7 +1951,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>fa</notehead>
         <beam number="1">end</beam>
       </note>
