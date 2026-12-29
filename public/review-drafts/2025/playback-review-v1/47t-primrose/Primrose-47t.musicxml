@@ -283,6 +283,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>fa</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -294,6 +295,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>so</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -618,6 +620,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>la</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -629,6 +632,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>fa</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -686,6 +690,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>fa</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -698,6 +703,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>mi</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -710,6 +716,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>la</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -722,6 +729,7 @@
         <type>eighth</type>
         <stem>up</stem>
         <notehead>mi</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -1101,6 +1109,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>la</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1112,6 +1121,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>so</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -1454,6 +1464,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>mi</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1466,6 +1477,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>la</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -1535,6 +1547,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>la</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1547,6 +1560,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notehead>mi</notehead>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
