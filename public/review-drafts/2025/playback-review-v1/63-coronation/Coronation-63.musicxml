@@ -343,7 +343,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>la</notehead>
         <beam number="1">begin</beam>
       </note>
@@ -1627,7 +1627,7 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
+        <stem>up</stem>
         <notehead>la</notehead>
         <beam number="1">end</beam>
       </note>
